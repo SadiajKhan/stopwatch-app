@@ -1,0 +1,39 @@
+/* BODY  STYLING */
+
+body {
+        background-color: thistle;
+        text-align: center;
+
+}
+
+/* HEADING  STYLING */
+
+#heading{
+    text-align: center;
+    font-size: 45px;
+}
+
+/* CONTAINERS  STYLING */
+
+h2{
+        display: inline-block;
+        width: 50px;
+        background-color: black;
+        color: white;
+        margin: 20px 10px;
+        padding: 5px;
+}
+
+/* BUTTONS  STYLING */
+
+button{
+    margin-top: 30px;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+button:hover{
+    color: black;
+    background-color: white;
+}
+
